@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Jishan Patel",
+    "email": "jishan@gmail.com",
+    "password": "Pankaj@123",
+    "status": "completed"
+  },
+  {
+    "name": "Param",
+    "email": "Param@gmail.com",
+    "password": "Param123",
+    "id": 1768287851537,
+    "status": "completed"
+  },
+  {
+    "name": "Vraj Patel",
+    "email": "Vraj@yahoo.com",
+    "password": "Vraj@123",
+    "id": 1768291772861,
+    "status": "pending"
+  },
+  {
+    "id": 1768294355009,
+    "name": "Harshit",
+    "email": "Harshit@yahoo.com",
+    "password": "$2b$10$E6IZookinBqBC81/bJ1ttOwvQwgnDerbJfibp.mzk4Ef5//wLfve2",
+    "status": "completed"
+  },
+  {
+    "id": 1768551130257,
+    "name": "Kashyap Patel",
+    "email": " Kashyap@gmail.com",
+    "status": "completed"
+  },
+  {
+    "id": 1768551257067,
+    "name": "Ravi Patel ",
+    "email": "Ravi@gmail.com",
+    "status": "completed"
+  },
+  {
+    "id": 1768551383805,
+    "name": "Harshit",
+    "email": "HarshitPatel@gmail.com",
+    "status": "completed"
+  },
+  {
+    "id": 1768551572376,
+    "name": "Govind Patel",
+    "email": "Govind@gmail.com",
+    "status": "completed"
+  },
+  {
+    "id": 1768552008452,
+    "name": "Govind Patel",
+    "email": "Govind@gmail.com",
+    "status": "completed"
+  },
+  {
+    "id": 1768559860961,
+    "name": "Param Patel",
+    "email": "Param@gmail.com",
+    "status": "pending"
+  },
+  {
+    "id": 1768560705091,
+    "name": "Ritesh",
+    "email": "Ritesh@gmail.com",
+    "status": "pending"
+  }
+]
